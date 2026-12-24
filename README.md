@@ -32,9 +32,11 @@ I'm a second-year **B.Tech Computer Science Engineering student** passionate abo
 ## 🚀 Featured Projects
 
 | Project | Description | Technologies |
-|---|---|---|
-| 🎬 CINEMAFLIX | Movie browsing website | HTML, CSS, JS |
-| 🛒 Amazon Clone | E-commerce frontend | HTML, CSS, JS |
+|---------|-------------|--------------|
+| 🎓 [CampusConnect](https://github.com/rishabh7565/CampusConnect) | Campus-focused web application | JavaScript |
+| 📊 [Student Performance Dashboard](https://github.com/rishabh7565/student-performance-dashboard) | Student performance analysis and visualization | Python |
+| 📚 [StudySync](https://github.com/rishabh7565/StudySync) | Study planner with backlog scheduling, Pomodoro sessions, exam tracking and progress reports | MongoDB, Express.js, React.js, Node.js |
+| 🎬 [KhwabCut](https://github.com/rishabh7565/khwabcut) | Automated content creation and social media publishing | Python, GitHub Actions, APIs |
 
 ## 🏆 Hackathons & Activities
 
@@ -65,12 +67,11 @@ I'm a second-year **B.Tech Computer Science Engineering student** passionate abo
     <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github"/>
   </a>
   <a href="https://www.codechef.com/users/each_stork_74">
-    <img src="https://img.shields.io/badge/HackerRank-Profile-2EC866?style=for-the-badge&logo=hackerrank"/>
-  </a>
+  <img src="https://img.shields.io/badge/CodeChef-Profile-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
+</a>
   <a href="https://leetcode.com/u/rishabh_1209/_dvp">
-    <img src="https://img.shields.io/badge/CodeChef-Profile-brown?style=for-the-badge&logo=codechef"/>
-  </a>
-</p>
+  <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
+</a>
 
 ## 🎯 2026 Goals
 
