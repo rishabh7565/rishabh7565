@@ -1,113 +1,90 @@
-# Hi there 👋, I'm Rishabh Pal
 
-## 🚀 About Me
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:00D9FF&height=200&section=header&text=RISHU%20KUMAR&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Developer%20%7C%20Designer%20%7C%20Tech%20Enthusiast&descAlignY=55&descSize=18"/>
+</p>
 
-🎓 B.Tech Computer Science & Engineering Student
-💻 Passionate about Web Development, Problem Solving, and Software Engineering
-🌱 Currently learning **React, JavaScript, Data Structures & Algorithms, and Full-Stack Development**
-🎯 Aspiring Software Engineer
+<h3 align="center">Building ideas into reality with code. </h3>
 
----
-
-## 🛠️ Tech Stack
-
-### Languages
-
-* C++
-* JavaScript
-* HTML5
-* CSS3
-
-### Frameworks & Libraries
-
-* React
-* Vite
-
-### Tools & Technologies
-
-* Git
-* GitHub
-* VS Code
-* Local Storage
-* Responsive Web Design
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=B.Tech+CSE+Student;Web+Developer;Python+%26+C%2B%2B+Learner;Graphic+Designer;Always+Learning+%26+Building"/>
+</p>
 
 ---
 
-## 📂 Featured Projects
+## 👨‍💻 About Me
 
-### 📝 Task Manager
+I'm a second-year **B.Tech Computer Science Engineering student** passionate about programming, web development and creative design.
 
-A responsive task management application with:
+- 🎓 B.Tech CSE Student
+- 🌐 Web Development Enthusiast
+- 🐍 Python & C++ Programmer (Learning)
+- 🧠 Exploring Data Structures & Algorithms
+- 🎨 Graphic Designer using Adobe tools
+- 🏆 Hackathon Participant
+- 🤝 Open to collaboration
 
-* Add, edit, and delete tasks
-* Search and filter functionality
-* Local Storage support
+## ⚡ Tech Stack
 
-### 🌐 Portfolio Website
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,cpp,js,html,css,bootstrap,git,github,vscode,photoshop,illustrator&perline=6"/>
+</p>
 
-A personal portfolio showcasing projects, skills, and achievements.
+## 🚀 Featured Projects
 
-### 💻 Web Development Projects
+| Project | Description | Technologies |
+|---|---|---|
+| 🎬 CINEMAFLIX | Movie browsing website | HTML, CSS, JS |
+| 🛒 Amazon Clone | E-commerce frontend | HTML, CSS, JS |
 
-A collection of HTML, CSS, and JavaScript projects demonstrating frontend development skills.
+## 🏆 Hackathons & Activities
 
----
+- VICADOTHON
+- OSCODE
+- Brainwave Hackathon
+- College Technical Club
+- Graphic Design Activities
 
-## 📈 Current Goals
+## 📊 GitHub Statistics
 
-* ✅ Master Data Structures & Algorithms
-* ✅ Build Full-Stack Projects
-* ✅ Contribute to Open Source
-* ✅ Secure a Software Development Internship
-* ✅ Improve Problem Solving Skills
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=codewith-rishuuu&show_icons=true&theme=tokyonight&hide_border=true"/>
+  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=codewith-rishuuu&theme=tokyonight&hide_border=true"/>
+</p>
 
----
+<p align="center">
+  <img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=codewith-rishuuu&layout=compact&theme=tokyonight&hide_border=true"/>
+</p>
 
-## 🌱 Currently Learning
+## 🌐 Connect With Me
 
-* React
-* Node.js
-* Express.js
-* MongoDB
-* REST APIs
-* DSA in C++
+<p align="center">
+  <a href="https://www.linkedin.com/in/rishukumar-developer">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
+  </a>
+  <a href="https://github.com/codewith-rishuuu">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github"/>
+  </a>
+  <a href="https://www.hackerrank.com/profile/rishukumar9818">
+    <img src="https://img.shields.io/badge/HackerRank-Profile-2EC866?style=for-the-badge&logo=hackerrank"/>
+  </a>
+  <a href="https://www.codechef.com/users/rishukumar_dvp">
+    <img src="https://img.shields.io/badge/CodeChef-Profile-brown?style=for-the-badge&logo=codechef"/>
+  </a>
+</p>
 
----
+## 🎯 2026 Goals
 
-## 🏆 Coding Profiles
-
-* GitHub: https://github.com/rishabh7565
-* LinkedIn: https://www.linkedin.com/in/rishabh-pal-238633343/
-* LeetCode: https://leetcode.com/u/rishabh_1209/
-
----
-
-## 📊 GitHub Stats
-
-> Replace the username below if needed.
-
-```markdown
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=rishabh7565&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rishabh7565&layout=compact&theme=tokyonight)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=rishabh7565&theme=tokyonight)
-```
-
----
-
-## 🤝 Connect with Me
-
-* GitHub: **github.com/rishabh7565**
-* LinkedIn: **linkedin.com/in/rishabh-pal-238633343**
-* LeetCode: **leetcode.com/u/rishabh_1209/**
-
----
-
-## 💡 Quote
-
-> "Keep learning, keep building, and let your code speak for itself."
+- [ ] Master DSA and problem solving
+- [ ] Build real-world projects
+- [ ] Improve Python and C++
+- [ ] Learn modern web development
+- [ ] Participate in more hackathons
+- [ ] Prepare for internships
 
 ---
 
-⭐ If you like my work, consider following me and starring my repositories!
+<h3 align="center">💡 Learn. Build. Improve. Repeat.</h3>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,100:203A43&height=100&section=footer"/>
+</p>
