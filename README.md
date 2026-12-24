@@ -49,12 +49,12 @@ I'm a second-year **B.Tech Computer Science Engineering student** passionate abo
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=codewith-rishuuu&show_icons=true&theme=tokyonight&hide_border=true"/>
-  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=codewith-rishuuu&theme=tokyonight&hide_border=true"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=rishabh7565&show_icons=true&theme=tokyonight&hide_border=true"/>
+  <img width="49%" src="https://streak-stats.demolab.com?user=rishabh7565&theme=tokyonight&hide_border=true"/>
 </p>
 
 <p align="center">
-  <img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=codewith-rishuuu&layout=compact&theme=tokyonight&hide_border=true"/>
+  <img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rishabh7565&layout=compact&theme=tokyonight&hide_border=true"/>
 </p>
 
 ## 🌐 Connect With Me
