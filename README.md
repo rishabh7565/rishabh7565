@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:00D9FF&height=200&section=header&text=RISHU%20KUMAR&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Developer%20%7C%20Designer%20%7C%20Tech%20Enthusiast&descAlignY=55&descSize=18"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:00D9FF&height=200&section=header&text=RISHABH%20PAL&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Developer%20%7C%20Designer%20%7C%20Tech%20Enthusiast&descAlignY=55&descSize=18"/>
 </p>
 
 <h3 align="center">Building ideas into reality with code. </h3>
@@ -58,16 +58,16 @@ I'm a second-year **B.Tech Computer Science Engineering student** passionate abo
 ## 🌐 Connect With Me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/rishukumar-developer">
+  <a href="https://www.linkedin.com/in/rishabhpal-tech/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
   </a>
-  <a href="https://github.com/codewith-rishuuu">
+  <a href="https://github.com/rishabh7565">
     <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github"/>
   </a>
-  <a href="https://www.hackerrank.com/profile/rishukumar9818">
+  <a href="https://www.codechef.com/users/each_stork_74">
     <img src="https://img.shields.io/badge/HackerRank-Profile-2EC866?style=for-the-badge&logo=hackerrank"/>
   </a>
-  <a href="https://www.codechef.com/users/rishukumar_dvp">
+  <a href="https://leetcode.com/u/rishabh_1209/_dvp">
     <img src="https://img.shields.io/badge/CodeChef-Profile-brown?style=for-the-badge&logo=codechef"/>
   </a>
 </p>
