@@ -6,7 +6,7 @@ I'm Rishabh, a computer science student at ABES Engineering College. I build web
 
 ## What should I study first?
 
-I built **StudySync** to turn a backlog into a weekly plan. A priority queue ranks topics by deadline, difficulty, exam dates and missed sessions. The scheduler fits them around locked study blocks and explains each score.
+I built [**StudySync**](https://github.com/rishabh7565/StudySync) to turn a backlog into a weekly plan. The [scheduler](https://github.com/rishabh7565/StudySync/blob/main/server/algorithms/scheduler.js) scores tasks using deadlines, difficulty, exam dates and missed sessions. It uses a priority queue to pick the next task and fits it around locked study blocks.
 
 [**Open the interactive planner →**](https://rishabh7565.github.io/studysync/) &nbsp; Try adding a backlog item and regenerating the plan. The demo uses sample data and saves changes in your browser.
 
