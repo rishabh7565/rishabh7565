@@ -1,6 +1,6 @@
 [![Rishabh Pal · Full-stack development and analytics](./banner.svg)](https://rishabh7565.github.io/)
 
-[Portfolio](https://rishabh7565.github.io/) &nbsp; · &nbsp; [Try StudySync](https://rishabh7565.github.io/studysync/) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/rishabhpal-tech/) &nbsp; · &nbsp; [CodeChef](https://www.codechef.com/users/each_stork_74)
+[Portfolio](https://rishabh7565.github.io/) &nbsp; · &nbsp; [StudySync](https://studysync-k3sg.onrender.com/) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/rishabhpal-tech/) &nbsp; · &nbsp; [CodeChef](https://www.codechef.com/users/each_stork_74)
 
 I'm Rishabh, a computer science student at ABES Engineering College. I build web apps for student life and use Python and SQL to answer questions about data. I also take online courses at IIT Guwahati and work on graphics with ACES, our college media club.
 
@@ -8,7 +8,7 @@ I'm Rishabh, a computer science student at ABES Engineering College. I build web
 
 I built [**StudySync**](https://github.com/rishabh7565/StudySync) to turn a backlog into a weekly plan. The [scheduler](https://github.com/rishabh7565/StudySync/blob/main/server/algorithms/scheduler.js) scores tasks using deadlines, difficulty, exam dates and missed sessions. It uses a priority queue to pick the next task and fits it around locked study blocks.
 
-[**Open the interactive planner →**](https://rishabh7565.github.io/studysync/) &nbsp; Try adding a backlog item and regenerating the plan. The demo uses sample data and saves changes in your browser.
+[**Open StudySync →**](https://studysync-k3sg.onrender.com/) Sign in to access your plan across devices. You can also [try the demo without an account](https://rishabh7565.github.io/studysync/). Add a backlog item and regenerate the plan to see how the schedule changes.
 
 ## Selected projects
 
